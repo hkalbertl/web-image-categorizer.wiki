@@ -1,5 +1,5 @@
 # web-image-categorizer wiki
 
 Topics:
-* [Tutorial](tutorial.md)
+* [Tutorial](Tutorial)
 * [FAQ](faq.md)
