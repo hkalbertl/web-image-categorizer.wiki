@@ -1,3 +1,3 @@
 Topics
-* [Tutorial](Tutorial)
+* [Documentation](Documentation)
 * [FAQ](faq.md)
