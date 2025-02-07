@@ -15,7 +15,7 @@ Download and install the signed .xpi from [release page](https://github.com/hkal
 ## WIC options
 ![WIC Options Page](https://github.com/user-attachments/assets/847d2a9a-3624-42a9-9a9e-f59122c2d930)
 * FileLu API Key: The API Key available in FileLu account page when enabled
-* Naming Templates: A list of target URL with destination directory / file name mapping. See below section for more.
+* Naming Templates: A list of target URL with destination directory / file name mapping. See [below section](#wic-naming-templates) for more.
 * Use of sidebar:
   * Default disabled, image will be saved to FileLu directly based on above Naming Templates.
   * If enabled, a sidebar will be shown to allow user to edit the destination directory / file name before saving to FileLu. The default directory / file name shown is sidebar is also based on above Naming Templates.
@@ -23,5 +23,5 @@ Download and install the signed .xpi from [release page](https://github.com/hkal
   * This option is not available when sidebar is enabled due to saving progress / results will be shown directly on sidebar.
 * Fallback Image Format: In case the image cannot be downloaded in its original format, WIC will use alternative method to download image and save as above format.
 
-## WIC Naming Templates
+## WIC naming templates
 _Coming soon_
