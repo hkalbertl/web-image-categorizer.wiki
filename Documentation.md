@@ -7,22 +7,29 @@
 
 ## WIC options
 ![WIC Options Page](https://github.com/user-attachments/assets/847d2a9a-3624-42a9-9a9e-f59122c2d930)
-* FileLu API Key: The API Key available in FileLu account page when enabled
-* Naming Templates: A list of target URL with destination directory / file name mapping. See [below section](#wic-naming-templates) for more.
-* Use of sidebar:
-  * Default disabled, image will be saved to FileLu directly based on above Naming Templates.
-  * If enabled, a sidebar will be shown to allow user to edit the destination directory / file name before saving to FileLu. The default directory / file name shown is sidebar is also based on above Naming Templates.
-* Notifications: When sidebar is disabled, WIC will use notifications to let user know the saving progress and result. Multiple levels of notification can be chosen.
-  * This option is not available when sidebar is enabled due to saving progress / results will be shown directly on sidebar.
-* Fallback Image Format: In case the image cannot be downloaded in its original format, WIC will use [alternative method](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/crossOrigin#anonymous) to download image and save as above format.
+* FileLu API Key: The API Key available on the FileLu account page when enabled.
+* Naming Templates
+  * A list of target URLs with destination directory/file name mappings. See the [section below](#wic-naming-templates) for more details.
+* Use of sidebar
+  * By default, this is disabled, and images will be saved to FileLu directly based on the [naming templates](#wic-naming-templates).
+  * If enabled, a sidebar will be displayed, allowing users to edit the destination directory/file name before saving to FileLu. The default directory/file name shown in the sidebar is also based on the [naming templates](#wic-naming-templates).
+* Notifications
+  * When the sidebar is disabled, WIC will use notifications to inform users about the saving progress and result.
+  * Multiple notification levels can be selected.
+  * This option is unavailable when the sidebar is enabled, as the saving progress/results will be displayed directly in the sidebar.
+* Fallback Image Format
+  * If an image cannot be downloaded in its original format, WIC will use an [alternative method](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/crossOrigin#anonymous) to download and save it in the specified format.
 
 ## WIC naming templates
 ![naming-template](https://github.com/user-attachments/assets/40f100e2-6444-428d-a7af-365ff67d89a7)
 
-User can define multiple naming templates based on target websites' URL. When a template is matched, the destination directory and file name will be used.
-* URL Pattern: The URL search pattern for matching web pages. Wildcard character * can be used.
-* Destination Directory Path: Full path to the directory on FileLu for saving target image. [WIC parameters](#wic-parameters) supported. The path must start with the "/" character.
-* File Name: The image file name template without extension name. [WIC parameters](#wic-parameters) supported.
+Users can define multiple naming templates based on target website URLs. When a template matches, the specified destination directory and file name will be used.
+* URL Pattern
+  * The URL search pattern for matching web pages. The wildcard character `*` can be used.
+* Destination Directory Path
+  * The full path to the directory on FileLu where the target image will be saved. [WIC parameters](#wic-parameters) are supported. The path must start with the `/` character.
+* File Name
+  * The image file name template without the file extension. [WIC parameters](#wic-parameters) are supported.
 
 ## WIC parameters
 The special text wrapped by curly braces that will be substituted during image saving.<br>
