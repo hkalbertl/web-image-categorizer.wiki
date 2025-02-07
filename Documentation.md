@@ -11,7 +11,7 @@
   * The API Key available on the FileLu account page when enabled.
 * Naming Templates
   * A list of target URLs with destination directory/file name mappings. See the [section below](#wic-naming-templates) for more details.
-* Use of sidebar
+* Use of Sidebar
   * By default, this is disabled, and images will be saved to FileLu directly based on the [naming templates](#wic-naming-templates).
   * If enabled, a sidebar will be displayed, allowing users to edit the destination directory/file name before saving to FileLu. The default directory/file name shown in the sidebar is also based on the [naming templates](#wic-naming-templates).
 * Notifications
