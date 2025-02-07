@@ -7,7 +7,8 @@
 
 ## WIC options
 ![WIC Options Page](https://github.com/user-attachments/assets/847d2a9a-3624-42a9-9a9e-f59122c2d930)
-* FileLu API Key: The API Key available on the FileLu account page when enabled.
+* FileLu API Key
+  * The API Key available on the FileLu account page when enabled.
 * Naming Templates
   * A list of target URLs with destination directory/file name mappings. See the [section below](#wic-naming-templates) for more details.
 * Use of sidebar
@@ -23,13 +24,15 @@
 ## WIC naming templates
 ![naming-template](https://github.com/user-attachments/assets/40f100e2-6444-428d-a7af-365ff67d89a7)
 
-Users can define multiple naming templates based on target website URLs. When a template matches, the specified destination directory and file name will be used.
+Users can define multiple naming templates based on target website URLs. When a template matches, the specified destination directory and file name will be used. You can use the test button at the end of each input box to test your patterns.
 * URL Pattern
   * The URL search pattern for matching web pages. The wildcard character `*` can be used.
 * Destination Directory Path
   * The full path to the directory on FileLu where the target image will be saved. [WIC parameters](#wic-parameters) are supported. The path must start with the `/` character.
+  * Leave blank to save files to the [fallback directory](#wic-fallback-location).
 * File Name
   * The image file name template without the file extension. [WIC parameters](#wic-parameters) are supported.
+  * Leave blank to use [fallback file name](#wic-fallback-location).
 
 ## WIC parameters
 The special text wrapped by curly braces that will be substituted during image saving.<br>
