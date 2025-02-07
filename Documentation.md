@@ -3,7 +3,8 @@
 * ![image](https://github.com/user-attachments/assets/fc7fe8eb-2842-409d-a2c0-5634791c5e4b)
 
 ## Add-on installation
-Download the add-on from [official FireFox add-on site](https://addons.mozilla.org/) or install the signed .xpi from project release page.
+Download and install the signed .xpi from project release page.
+(TODO: Make it available on [official FireFox add-on site](https://addons.mozilla.org/))
 
 ## Add-on setup
 * After installation, WIC button is available in extensions
