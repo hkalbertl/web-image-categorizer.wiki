@@ -35,33 +35,41 @@ Users can define multiple naming templates based on target website URLs. When a 
   * Leave blank to use [fallback file name](#wic-fallback-location).
 
 ## WIC parameters
-The special text wrapped by curly braces that will be substituted during image saving.<br>
-Let's take `https://www.example.com/gallery/album1/photo?id=1234&sort=name` as the example and assumed the save action triggered at `2024-12-31 23:59:58`.
+WIC parameters are special text wrapped in curly braces `{}` that will be substituted during the image-saving process.<br>
+Let's take the following URL as an example: `https://www.example.com/gallery/album1/photo?id=1234&sort=name`<br>
+Assume the save action is triggered on `2024-12-31` at `23:59:58`.
 * {host}
-  * The host name of the page that containing target image. Which is `www.example.com` in above example.
+  * The hostname of the page containing the target image.
+  * Example: `www.example.com`
 * {title}
-  * The title of the page that containing target image.
+  * The title of the page containing the target image.
 * {now}
-  * The current date/time of triggering save action. The format is `YYYYMMDDMMHHmmss`. Please use {now-???} to customize your preferred format.
+  * The current date/time when the save action is triggered.
+  * Format: `YYYYMMDDMMHHmmss`
+  * Example: `20241231235958`
+  * To customize the format, use {now-???} (see below)
 * {today}
-  * The current date of triggering save action. The format is `YYYYMMDD`. Please use {now-???} to customize your preferred format.
+  * The current date when the save action is triggered.
+  * Format: `YYYYMMDD`
+  * Example: `20241231`
+  * To customize the format, use {now-???} (see below)
 * {now-???}
-  * The current date/time of triggering save action in your preferred format. Replace the ??? with a supported format as mentioned on [day.js documentation](https://day.js.org/docs/en/display/format). Here are some more example:
-    * {now-YYMMDD}: 241231
-    * {now-HHMMss}: 235958
-    * {now-DDHHmma}: 312359pm
+  * The current date/time in your preferred format. Replace `???` with a supported format as specified in the [day.js documentation](https://day.js.org/docs/en/display/format). For example:
+    * {now-YYMMDD}: `241231`
+    * {now-HHMMss}: `235958`
+    * {now-DDHHmma}: `312359pm`
 * {path-???}
-  * The sub-directory name of the page that containing target image. Replace the ??? with the position (start with 1) in URL. For example:
-    * {path-1}: gallery
-    * {path-2}: photo
-    * {path-9}: (does not exist and WIC will save to [fallback location](#wic-fallback-location))
+  * Extracts a subdirectory name from the page URL. Replace `???` with the position (starting from `1`). For example:
+    * {path-1}: `gallery`
+    * {path-2}: `photo`
+    * {path-9}: _(Does not exist; WIC will save to the [fallback location](#wic-fallback-location).)_
 * {query-???}
-  * The query string parameter of the page that containing target image. Replace the ??? with the name exact name of parameter. For example:
-    * {query-id}: 1234
-    * {query-sort}: name
-    * {query-ref}: (does not exist and WIC will save to [fallback location](#wic-fallback-location))
+  * Extracts a query string parameter from the URL. Replace `???` with the exact parameter name. For example:
+    * {query-id}: `1234`
+    * {query-sort}: `name`
+    * {query-foobar}: _(Does not exist; WIC will save to the [fallback location](#wic-fallback-location).)_
 
-## WIC Fallback Location
-When error occurred when applying template matching, such as missing query string parameter, WIC will save the image to fallback location:
+## WIC fallback location
+When an error occurred when applying template matching, such as missing target query string parameter, WIC will save the image to the fallback location:
 * Directory: /WebImageCategorizer/{host}
 * File Name: {now}
