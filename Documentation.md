@@ -61,7 +61,8 @@ Assume the save action is triggered on `2024-12-31` at `23:59:58`.
 * {path-???}
   * Extracts a subdirectory name from the page URL. Replace `???` with the position (starting from `1`). For example:
     * {path-1}: `gallery`
-    * {path-2}: `photo`
+    * {path-2}: `album1`
+    * {path-3}: `photo`
     * {path-9}: _(Does not exist; WIC will save to the [fallback location](#wic-fallback-location).)_
 * {query-???}
   * Extracts a query string parameter from the URL. Replace `???` with the exact parameter name. For example:
