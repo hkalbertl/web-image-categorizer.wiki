@@ -13,7 +13,7 @@
   * A list of target URLs with destination directory/file name mappings. See the [section below](#wic-naming-templates) for more details.
 * Use of Sidebar
   * By default, this is disabled, and images will be saved to FileLu directly based on the [naming templates](#wic-naming-templates).
-  * If enabled, a sidebar will be displayed, allowing users to edit the destination directory/file name before saving to FileLu. The default directory/file name shown in the sidebar is also based on the [naming templates](#wic-naming-templates).
+  * If enabled, a [sidebar](#sidebar) will be displayed, allowing users to edit the destination directory/file name before saving to FileLu. The default directory/file name shown in the sidebar is also based on the [naming templates](#wic-naming-templates).
 * Notifications
   * When the sidebar is disabled, WIC will use notifications to inform users about the saving progress and result.
   * Multiple notification levels can be selected.
@@ -75,8 +75,12 @@ When an error occurred when applying template matching, such as missing target q
 * Directory: /WebImageCategorizer/{host}
 * File Name: {now}
 
+## Sidebar
+![wic-sidebar](https://github.com/user-attachments/assets/f3c1b590-0f1d-4ad8-a17f-84be33b66fd9)
+While the WIC facilitates image uploads with just two clicks, users have the option to enable the sidebar. This feature allows for adjustments to details such as the directory path and file name immediately prior to uploading to FileLu.
+
 ## Encryption
-As of v0.2.0, WIC supports client-side encryption by using [WCipher](https://github.com/hkalbertl/wcipher). Users can define their own encryption password in [options page](#wic-options). After that, switch on the `Use client-side encryption` on sidebar and press `Save` button to upload the encrypted image. If siderbar is disabled, users can switch on the `Use client-side encryption when available` option under each [naming template](#wic-naming-templates).
+As of v0.2.0, WIC supports client-side encryption by using [WCipher](https://github.com/hkalbertl/wcipher). Users can define their own encryption password in [options page](#wic-options). After that, switch on the `Use client-side encryption` on [sidebar](#sidebar) and press `Save` button to upload the encrypted image. If siderbar is disabled, users can switch on the `Use client-side encryption when available` option under each [naming template](#wic-naming-templates).
 
 ## Decryption
 The encrypted images are uploaded to FileLu with a `.enc` file extension. These files are protected by an user provided password. In order to view original images, users may try:
