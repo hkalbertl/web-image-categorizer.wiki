@@ -76,7 +76,7 @@ When an error occurred when applying template matching, such as missing target q
 * File Name: {now}
 
 ## Encryption
-As of v0.2.0, WIC supports client-side encryption by using [WCipher](https://github.com/hkalbertl/wcipher). Users can define their own encryption password in [Options](#wic-options) page. After that, switch on the `Use client-side encryption` on sidebar and press `Save` button to upload the encrypted image. If siderbar is disabled, users can switch on the `Use client-side encryption when available` option under each [naming template](#wic-naming-templates).
+As of v0.2.0, WIC supports client-side encryption by using [WCipher](https://github.com/hkalbertl/wcipher). Users can define their own encryption password in [options page](#wic-options). After that, switch on the `Use client-side encryption` on sidebar and press `Save` button to upload the encrypted image. If siderbar is disabled, users can switch on the `Use client-side encryption when available` option under each [naming template](#wic-naming-templates).
 
 ## Decryption
 The encrypted images are uploaded to FileLu with a `.enc` file extension. These files are protected by an user provided password. In order to view original images, users may try:
