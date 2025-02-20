@@ -80,10 +80,10 @@ When an error occurred when applying template matching, such as missing target q
 While the WIC facilitates image uploads with just two clicks, users have the option to enable the sidebar. This feature allows for adjustments to details such as the directory path and file name immediately prior to uploading to FileLu.
 
 ## Encryption
-As of v0.2.0, WIC supports client-side encryption by using [WCipher](https://github.com/hkalbertl/wcipher). Users can define their own encryption password in [options page](#wic-options). After that, switch on the `Use client-side encryption` on [sidebar](#sidebar) and press `Save` button to upload the encrypted image. If siderbar is disabled, users can switch on the `Use client-side encryption when available` option under each [naming template](#wic-naming-templates).
+As of version 0.2.0, the WIC supports client-side encryption utilizing the [WCipher](https://github.com/hkalbertl/wcipher) library. Users may define their own encryption password within the [options page](#wic-options). Following this, they can enable the `Use client-side encryption` option in the [sidebar](#sidebar) and press the "Save" button to upload the encrypted image. If the sidebar is disabled, users may select the `Use client-side encryption when available` option within each [naming template](#wic-naming-templates).
 
 ## Decryption
-The encrypted images are uploaded to FileLu with a `.enc` file extension. These files are protected by an user provided password. In order to view original images, users may try:
-* Easy: Use [GalleryLu](https://github.com/hkalbertl/gallerylu) to view encrypted images.
-* Medium: Download the encrypted images and using [wcipher-cli](https://github.com/hkalbertl/wcipher-cli) command line tool for decryption.
-* Hard: Develop a tool that using [WCipher](https://github.com/hkalbertl/wcipher) library for decryption.
+The encrypted images are uploaded to FileLu with a `.enc` file extension. These files are secured using a user-provided password. To view the original images, users may consider the following methods:
+* Easy: Utilize [GalleryLu](https://github.com/hkalbertl/gallerylu) to view encrypted images.
+* Medium: Download the encrypted images using one of FileLu's various download options, such as FTP, [WebDAV](https://filelu.com/pages/cloud-drive/), or directly from their website, and use the [wcipher-cli](https://github.com/hkalbertl/wcipher-cli) command line tool for decryption.
+* Hard: Develop a custom tool that employs the [WCipher](https://github.com/hkalbertl/wcipher) library for decryption.
