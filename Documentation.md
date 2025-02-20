@@ -74,3 +74,12 @@ Assume the save action is triggered on `2024-12-31` at `23:59:58`.
 When an error occurred when applying template matching, such as missing target query string parameter, WIC will save the image to the fallback location:
 * Directory: /WebImageCategorizer/{host}
 * File Name: {now}
+
+## Encryption
+As of v0.2.0, WIC supports client-side encryption by using [WCipher](https://github.com/hkalbertl/wcipher). Users can define their own encryption password in Options page. After that, switch on the `Use client-side encryption` on sidebar and press `Save` button to upload the encrypted image. If siderbar is disabled, users can switch on the `Use client-side encryption when available` option under each `Naming Template`.
+
+## Decryption
+The encrypted images are uploaded to FileLu with a `.enc` file extension. These files are protected by an user provided password. In order to view original images, users may try:
+* Easy: Use [GalleryLu](https://github.com/hkalbertl/gallerylu) to view encrypted images.
+* Medium: Download the encrypted images and using [wcipher-cli](https://github.com/hkalbertl/wcipher-cli) command line tool for decryption.
+* Hard: Develop a tool that using [WCipher](https://github.com/hkalbertl/wcipher) library for decryption.
