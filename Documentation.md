@@ -2,6 +2,8 @@
 * After registered a FileLu account, navigate to the [account page](https://filelu.com/account/) and enable the Developer API Key as shown below. Copy the API key and configurate it in [options page](#wic-options).<br>![FileLu API Key](https://github.com/user-attachments/assets/fc7fe8eb-2842-409d-a2c0-5634791c5e4b)
 * Alternatively, you can enable the FileLu S5 Object Storage and use the Access and Secret keys for WIC.<br>![FileLu S5 Object Storage](https://github.com/user-attachments/assets/2d3238b8-c0b9-4aa2-b7ff-fc87ee7ce883)
 
+> **Note**: See the [Connection Methods](Connection-Methods) page for guidance on selecting the most suitable option for WIC.
+
 ## WIC initial setup
 * After installation, WIC button is available in [FireFox extensions button](https://support.mozilla.org/en-US/kb/extensions-button).<br>![WIC Popup](https://github.com/user-attachments/assets/5b370e30-1caf-49c9-9001-5d1ac59e9190)
 * Click on the WIC button and select Options, which will describe in [next section](#wic-options).<br>![WIC Popup Menu](https://github.com/user-attachments/assets/6513309c-2c95-4cf2-9b5f-28665d1eb4e0)
