@@ -11,9 +11,9 @@
 * Storage Providers
   * FileLu API
     * The Developer API Key available on the FileLu account page when enabled.
-  * FileLu S5
+  * FileLu S5 (v0.3.0)
     * The FileLu S5 Object Storage Access and Secret Keys available on the FileLu account page when enabled.
-  * AWS S3 Compatible
+  * AWS S3 Compatible (v0.3.1)
     * Apply the Access ID and Secret Key from any AWS S3 compatible storage provider.
 * Naming Templates
   * A list of target URLs with destination directory/file name mappings. See the [section below](#wic-naming-templates) for more details.
@@ -28,8 +28,7 @@
   * If an image cannot be downloaded in its original format, WIC will use an [alternative method](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/crossOrigin#anonymous) to download and save it in the specified format.
 
 ## WIC naming templates
-![naming-template](https://github.com/user-attachments/assets/f2a368b9-3b1b-43f1-aec1-d5ccb4f3746e)
-
+![naming-template](https://github.com/user-attachments/assets/c94bfdba-247f-40a2-a953-3873594b9c21)
 Users can define multiple naming templates based on target website URLs. When a template matches, the specified destination directory and file name will be used. You can use the test button at the end of each input box to test your patterns.
 * URL Pattern
   * The URL search pattern for matching web pages. The wildcard character `*` can be used.
@@ -81,8 +80,11 @@ When an error occurred when applying template matching, such as missing target q
 * Directory: /WebImageCategorizer/{host}
 * File Name: {now}
 
+If you preferred to use another location as fallback, you can add an entry at the bottom of [naming templates](#wic-naming-templates) that using `https://*` as URL Pattern with the Directory / File Name that fit for you. Here is an example:
+![wic-sidebar](https://github.com/user-attachments/assets/f5632941-f425-43c7-9af1-5f939ae42ffa)
+
 ## Sidebar
-![wic-sidebar](https://github.com/user-attachments/assets/f3c1b590-0f1d-4ad8-a17f-84be33b66fd9)
+![wic-sidebar](https://github.com/user-attachments/assets/301af1fb-d5d4-4a93-a318-1bd135535e2d)
 While the WIC facilitates image uploads with just two clicks, users have the option to enable the sidebar. This feature allows for adjustments to details such as the directory path and file name immediately prior to uploading to FileLu.
 
 ## Encryption
