@@ -1,6 +1,19 @@
-## FileLu setup
+## Storage Providers
+
+### FileLu Native API
 * After registered a FileLu account, navigate to the [account page](https://filelu.com/account/) and enable the Developer API Key as shown below. Copy the API key and configurate it in [options page](#wic-options).<br>![FileLu API Key](https://github.com/user-attachments/assets/fc7fe8eb-2842-409d-a2c0-5634791c5e4b)
+
+### FileLu S5 Object Storage API
 * Alternatively, you can enable the FileLu S5 Object Storage and use the Access and Secret keys for WIC.<br>![FileLu S5 Object Storage](https://github.com/user-attachments/assets/2d3238b8-c0b9-4aa2-b7ff-fc87ee7ce883)
+
+### Other AWS S3 Compatible Providers
+
+Several AWS S3–compatible storage providers can work with WIC. To connect, you generally need:
+
+* **Host name** – the domain name of your storage service.  
+* **Access ID** – the ID used for authentication.  
+* **Secret Key** – the secret key corresponding to the Access ID.  
+* **Region** – optional for some providers.
 
 > **Note**: See the [Connection Methods](Connection-Methods) page for guidance on selecting the most suitable option for WIC.
 
