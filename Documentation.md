@@ -8,7 +8,7 @@
 
 ## WIC options
 ![WIC Options Page](https://github.com/user-attachments/assets/cc33025b-0966-4a93-be1a-c7e9f5c754d4)
-* Storage Provider
+* Storage Providers
   * FileLu API
     * The Developer API Key available on the FileLu account page when enabled.
   * FileLu S5
