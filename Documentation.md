@@ -56,6 +56,7 @@ Users can define multiple naming templates based on target website URLs. When a 
   * Leave blank to use [fallback file name](#wic-fallback-location).
 * Description (v0.3.4)
   * For FileLu S5 / AWS S3 only, an optional text saved as S3 meta data with the key `x-amz-meta-description`. [WIC parameters](#wic-parameters) are supported.
+  * The saved description can be viewed with any tool that supports S3 metadata. For example, using the AWS CLI:<br>![WIC Options Page](https://github.com/user-attachments/assets/d7bedab0-c95e-4e39-858c-a28aff8ec5cf)
 
 ## WIC parameters
 WIC parameters are special text wrapped in curly braces `{}` that will be substituted during the image-saving process.<br>
