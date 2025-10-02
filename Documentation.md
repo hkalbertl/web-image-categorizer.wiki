@@ -1,10 +1,10 @@
 ## Storage Providers
 
-### FileLu Native API
-* After registered a FileLu account, navigate to the [account page](https://filelu.com/account/) and enable the Developer API Key as shown below. Copy the API key and configurate it in [options page](#wic-options).<br>![FileLu API Key](https://github.com/user-attachments/assets/fc7fe8eb-2842-409d-a2c0-5634791c5e4b)
-
 ### FileLu S5 Object Storage API
-* Alternatively, you can enable the FileLu S5 Object Storage and use the Access and Secret keys for WIC.<br>![FileLu S5 Object Storage](https://github.com/user-attachments/assets/2d3238b8-c0b9-4aa2-b7ff-fc87ee7ce883)
+* After registered a FileLu account, navigate to the [account page](https://filelu.com/account/) and enable the **FileLu S5 Object Storage** and use the Access and Secret keys for WIC.<br>![FileLu S5 Object Storage](https://github.com/user-attachments/assets/2d3238b8-c0b9-4aa2-b7ff-fc87ee7ce883)
+
+### FileLu Developer API
+* Alternatively, you can enable the Developer API Key as shown below. Copy the **API key** and configurate it in [options page](#wic-options).<br>![FileLu API Key](https://github.com/user-attachments/assets/fc7fe8eb-2842-409d-a2c0-5634791c5e4b)
 
 ### Other AWS S3 Compatible Providers
 
@@ -22,12 +22,12 @@ Several AWS S3–compatible storage providers can work with WIC. To connect, you
 * Click on the WIC button and select Options, which will describe in [next section](#wic-options).<br>![WIC Popup Menu](https://github.com/user-attachments/assets/6513309c-2c95-4cf2-9b5f-28665d1eb4e0)
 
 ## WIC options
-![WIC Options Page](https://github.com/user-attachments/assets/cc33025b-0966-4a93-be1a-c7e9f5c754d4)
+![WIC Options Page](https://github.com/user-attachments/assets/f95efbab-5e07-4781-875b-9917d0539ec2)
 * Storage Providers
-  * FileLu API
-    * The Developer API Key available on the FileLu account page when enabled.
   * FileLu S5 (v0.3.0)
     * The FileLu S5 Object Storage Access and Secret Keys available on the FileLu account page when enabled.
+  * FileLu Developer API
+    * The Developer API Key available on the FileLu account page when enabled.
   * AWS S3 Compatible (v0.3.1)
     * Apply the Access ID and Secret Key from any AWS S3 compatible storage provider.
 * Naming Templates
@@ -53,6 +53,8 @@ Users can define multiple naming templates based on target website URLs. When a 
 * File Name
   * The image file name template without the file extension. [WIC parameters](#wic-parameters) are supported.
   * Leave blank to use [fallback file name](#wic-fallback-location).
+* Description (v0.3.4)
+  * For FileLu S5 / AWS S3 only, an optional text saved as S3 meta data with the key `x-amz-meta-description`. [WIC parameters](#wic-parameters) are supported.
 
 ## WIC parameters
 WIC parameters are special text wrapped in curly braces `{}` that will be substituted during the image-saving process.<br>
@@ -73,6 +75,8 @@ Assume the save action is triggered on `2024-12-31` at `23:59:58`.
   * Format: `YYYYMMDD`
   * Example: `20241231`
   * To customize the format, use {now-???} (see below)
+* {url}
+  * Available for Description only. The full URL that contain target image.
 * {now-???}
   * The current date/time in your preferred format. Replace `???` with a supported format as specified in the [day.js documentation](https://day.js.org/docs/en/display/format). For example:
     * {now-YYMMDD}: `241231`
@@ -99,7 +103,7 @@ If you preferred to use another location as fallback, you can add an entry at th
 ![wic-sidebar](https://github.com/user-attachments/assets/f5632941-f425-43c7-9af1-5f939ae42ffa)
 
 ## Sidebar
-![wic-sidebar](https://github.com/user-attachments/assets/301af1fb-d5d4-4a93-a318-1bd135535e2d)
+![wic-sidebar](https://github.com/user-attachments/assets/6e67309a-a0f8-4e9d-ae5f-6b2fc5641a52)
 While the WIC facilitates image uploads with just two clicks, users have the option to enable the sidebar. This feature allows for adjustments to details such as the directory path and file name immediately prior to uploading to FileLu.
 
 ## Encryption
