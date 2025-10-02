@@ -43,7 +43,8 @@ Several AWS S3–compatible storage providers can work with WIC. To connect, you
   * If an image cannot be downloaded in its original format, WIC will use an [alternative method](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/crossOrigin#anonymous) to download and save it in the specified format.
 
 ## WIC naming templates
-![naming-template](https://github.com/user-attachments/assets/c94bfdba-247f-40a2-a953-3873594b9c21)
+![naming-template](https://github.com/user-attachments/assets/6b3c109f-9867-4220-b66e-77e180c36d26)
+
 Users can define multiple naming templates based on target website URLs. When a template matches, the specified destination directory and file name will be used. You can use the test button at the end of each input box to test your patterns.
 * URL Pattern
   * The URL search pattern for matching web pages. The wildcard character `*` can be used.
