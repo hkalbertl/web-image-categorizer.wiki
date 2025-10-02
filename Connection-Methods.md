@@ -1,6 +1,6 @@
-As of v0.3.0, WIC supports both the FileLu Native API and the S5 object storage API for saving images. You can also connect to any AWS S3–compatible storage provider. Use the table below to compare the differences:
+As of v0.3.0, WIC supports both the FileLu Developer API and the S5 object storage API for saving images. You can also connect to any AWS S3–compatible storage provider. Use the table below to compare the differences:
 
-| Feature              | FileLu Native API         | FileLu S5 API                        | AWS S3 Compatible API           |
+| Feature              | FileLu Developer API      | FileLu S5 API                        | AWS S3 Compatible API           |
 |----------------------|---------------------------|---------------------------------------|---------------------------------|
 | **Provider**         | FileLu only               | FileLu only                           | Any S3-compatible provider      |
 | **Authentication**   | Single FileLu API Key     | FileLu Access Key + Secret Key        | Access Key ID + Secret Key      |
@@ -12,9 +12,9 @@ As of v0.3.0, WIC supports both the FileLu Native API and the S5 object storage 
 
 ## Potential Request Overheads
 
-Because of the FileLu Native API design, there is no single "direct upload" call. Instead, several requests are required to resolve the folder path before saving a file. For example, uploading an image to `/path/to/save/image.jpg` involves:
+Because of the FileLu Developer API design, there is no single "direct upload" call. Instead, several requests are required to resolve the folder path before saving a file. For example, uploading an image to `/path/to/save/image.jpg` involves:
 
-**FileLu Native API**
+**FileLu Developer API**
 1. List the subfolders of the root folder to get the folder ID for `path`.  
 2. List the subfolders of `path` to get the folder ID for `to`.  
 3. List the subfolders of `to` to get the folder ID for `save`.  
@@ -27,4 +27,4 @@ Because of the FileLu Native API design, there is no single "direct upload" call
 - A single `PUT` request uploads the file directly to the full destination path.  
 - Missing folders are created automatically by the server.  
 
-> **Note:** While the FileLu Native API provides the best compatibility with FileLu, uploads may take longer when saving files into deeper folder structures because of the extra folder resolution steps.
+> **Note:** While the FileLu Developer API provides the best compatibility with FileLu, uploads may take longer when saving files into deeper folder structures because of the extra folder resolution steps.
