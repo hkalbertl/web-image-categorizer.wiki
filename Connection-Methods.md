@@ -28,3 +28,11 @@ Because of the FileLu Developer API design, there is no single "direct upload" c
 - Missing folders are created automatically by the server.  
 
 > **Note:** While the FileLu Developer API provides the best compatibility with FileLu, uploads may take longer when saving files into deeper folder structures because of the extra folder resolution steps.
+
+## Tested AWS S3 Compatible Providers
+| Providers         | S3 Region      | S3 URL Style     | Status                        |
+|-------------------|----------------|------------------|-------------------------------|
+| [Backblaze B2](https://www.backblaze.com/cloud-storage) | (Optional) | Virtual Host | ✅ Working |
+| [iDrive e2](https://www.idrive.com/s3-storage-e2/) | (Optional) | Virtual Host | ✅ Working |
+| [Cloudflare R2](https://www.cloudflare.com/developer-platform/products/r2/) | "auto" | Virtual Host / Path | ❌ Not working<br/>Tried both styles, persistent SignatureDoesNotMatch error in browser |
+| [Tebi](https://tebi.io/) | (Optional) | Virtual Host | ✅ Working<br/>**Warning:** Tebi will be shut down on March 31, 2026 |
