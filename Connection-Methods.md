@@ -36,3 +36,5 @@ Because of the FileLu Developer API design, there is no single "direct upload" c
 | [iDrive e2](https://www.idrive.com/s3-storage-e2/) | (Optional) | Virtual Host | ✅ Working |
 | [Cloudflare R2](https://www.cloudflare.com/developer-platform/products/r2/) | "auto" | Virtual Host / Path | ❌ Not working<br/>Tried both styles, persistent SignatureDoesNotMatch error in browser |
 | [Tebi](https://tebi.io/) | (Optional) | Virtual Host | ✅ Working<br/>**Warning:** Tebi will be shut down on March 31, 2026 |
+
+> **Note:** Assume CORS is configured to allow uploads from any origin.
